@@ -1,6 +1,6 @@
 {
  "about": "Posts planned for Buffer. The daily task (08:37 ART) schedules every post whose slot is in the next 3 days and whose video link is not in Buffer yet, up to 10 scheduled posts per channel (Buffer Free). Offer texts are used only when \"offer_live\" is true (set it to true in the same chat that puts the Nomeku 100 buy links on nomeku.com/gift; the task reads no web page). Posts with \"trial\": true are Instagram trial reels, saved as Buffer drafts. Arms: pf = payoff-first opening, pr = problem-first (growth-lab.md).",
- "offer_live": false,
+ "offer_live": true,
  "batch": "b6",
  "made": "2026-12-08",
  "posts": [
