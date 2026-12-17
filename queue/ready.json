@@ -1,157 +1,9 @@
 {
  "about": "Posts planned for Buffer. The daily task (08:37 ART) schedules every post whose slot is in the next 3 days and whose video link is not in Buffer yet, up to 10 scheduled posts per channel (Buffer Free). Offer texts are used only when \"offer_live\" is true (set it to true in the same chat that puts the Nomeku 100 buy links on nomeku.com/gift; the task reads no web page). Posts with \"trial\": true are Instagram trial reels, saved as Buffer drafts. Arms: pf = payoff-first opening, pr = problem-first (growth-lab.md).",
  "offer_live": true,
- "batch": "sw261215",
- "made": "2026-12-15",
+ "batch": "sw261217",
+ "made": "2026-12-17",
  "posts": [
-  {
-   "id": "sw-2026-12-12-1000",
-   "slot": "2026-12-12T10:00:00-03:00",
-   "video": "nomeku-sw-roman-roman-gold-s91002",
-   "format": "sweep",
-   "family": "roman",
-   "digits": "roman",
-   "theme": "gold",
-   "kind": "proven",
-   "hook": "Extreme sudoku. In Roman numerals.",
-   "batch": "sw201210",
-   "length_s": 24.6,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e5f3d1a20b5a47e290346a8c2ba63bad0d4f4ea6/videos/2026-12/nomeku-sw-roman-roman-gold-s91002.mp4",
-    "text": "Extreme sudoku. In Roman numerals.\n\nThe rule: a numeral goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:26, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nSave this for your next puzzle 🔖\n\n#sudoku #romannumerals #logicpuzzles #braingames #satisfying",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "sw-2026-12-12-1500",
-   "slot": "2026-12-12T15:00:00-03:00",
-   "video": "nomeku-sw-flags-europe-dark-s91003",
-   "format": "sweep",
-   "family": "flags",
-   "digits": "europe",
-   "theme": "dark",
-   "kind": "echo",
-   "hook": "Sudoku… with flags.",
-   "batch": "sw201210",
-   "length_s": 24.77,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e5f3d1a20b5a47e290346a8c2ba63bad0d4f4ea6/videos/2026-12/nomeku-sw-flags-europe-dark-s91003.mp4",
-    "text": "Sudoku… with flags.\n\nThe rule: a flag goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:23, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment your time ⏱️\n\n#sudoku #flags #geography #logicpuzzles #braingames",
-    "text_offer": null
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e5f3d1a20b5a47e290346a8c2ba63bad0d4f4ea6/videos/2026-12/nomeku-sw-flags-europe-dark-s91003.mp4",
-    "title": "Sudoku… with flags.",
-    "text": "Note a flag only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:23, solved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "sw-2026-12-12-2100",
-   "slot": "2026-12-12T21:00:00-03:00",
-   "video": "nomeku-sw-gold-standard-gold-s91004",
-   "format": "sweep",
-   "family": "gold",
-   "digits": "standard",
-   "theme": "gold",
-   "kind": "proven",
-   "hook": "Every note becomes an answer.",
-   "batch": "sw201210",
-   "length_s": 24.8,
-   "offer": true,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e5f3d1a20b5a47e290346a8c2ba63bad0d4f4ea6/videos/2026-12/nomeku-sw-gold-standard-gold-s91004.mp4",
-    "text": "Every note becomes an answer.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:26, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nFollow for a new solve every day\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": "Every note becomes an answer.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:26, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n🎁 Want 100 more? Nomeku 100: 100 printable puzzles, Mini to Extreme, every one verified, with the method on one page. nomeku.com/gift\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e5f3d1a20b5a47e290346a8c2ba63bad0d4f4ea6/videos/2026-12/nomeku-sw-gold-standard-gold-s91004.mp4",
-    "title": "Every note becomes an answer. Extreme sudoku, solved with notes only",
-    "text": "Note a digit only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:26, solved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Note a digit only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:26, solved with the Nomeku Method.\nGift idea for a sudoku fan: Nomeku 100, 100 printable puzzles from Mini to Extreme → nomeku.com/gift\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
-   }
-  },
-  {
-   "id": "sw-2026-12-13-1000",
-   "slot": "2026-12-13T10:00:00-03:00",
-   "video": "nomeku-sw-emoji-fruits-dark-s91006",
-   "format": "sweep",
-   "family": "emoji",
-   "digits": "fruits",
-   "theme": "dark",
-   "kind": "experiment",
-   "hook": "No numbers. Just fruit.",
-   "batch": "sw201210",
-   "length_s": 24.7,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@5924e7b1be637541f940da66fb899b6834a4c07d/videos/2026-12/nomeku-sw-emoji-fruits-dark-s91006.mp4",
-    "text": "No numbers. Just fruit.\n\nThe rule: a fruit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:25, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nSave this for your next puzzle 🔖\n\n#sudoku #emoji #logicpuzzles #braingames #satisfying",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "sw-2026-12-13-1500",
-   "slot": "2026-12-13T15:00:00-03:00",
-   "video": "nomeku-sw-flags-america-gold-s91010",
-   "format": "sweep",
-   "family": "flags",
-   "digits": "america",
-   "theme": "gold",
-   "kind": "variant",
-   "hook": "Every number is a flag.",
-   "batch": "sw201210",
-   "length_s": 25.6,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@5924e7b1be637541f940da66fb899b6834a4c07d/videos/2026-12/nomeku-sw-flags-america-gold-s91010.mp4",
-    "text": "Every number is a flag.\n\nThe rule: a flag goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:09, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment your time ⏱️\n\n#sudoku #flags #geography #logicpuzzles #braingames",
-    "text_offer": null
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@5924e7b1be637541f940da66fb899b6834a4c07d/videos/2026-12/nomeku-sw-flags-america-gold-s91010.mp4",
-    "title": "Every number is a flag. Extreme sudoku, solved with notes only",
-    "text": "Note a flag only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:09, solved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "sw-2026-12-13-2100",
-   "slot": "2026-12-13T21:00:00-03:00",
-   "video": "nomeku-sw-std-standard-dark-s91013",
-   "format": "sweep",
-   "family": "std",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "proven",
-   "hook": "No guessing. Not once.",
-   "batch": "sw201210",
-   "length_s": 24.97,
-   "offer": true,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@5924e7b1be637541f940da66fb899b6834a4c07d/videos/2026-12/nomeku-sw-std-standard-dark-s91013.mp4",
-    "text": "No guessing. Not once.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:20, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nFollow for a new solve every day\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": "No guessing. Not once.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:20, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n🎁 Want 100 more? Nomeku 100: 100 printable puzzles, Mini to Extreme, every one verified, with the method on one page. nomeku.com/gift\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@5924e7b1be637541f940da66fb899b6834a4c07d/videos/2026-12/nomeku-sw-std-standard-dark-s91013.mp4",
-    "title": "No guessing. Not once. Extreme sudoku, solved with notes only",
-    "text": "Note a digit only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:20, solved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Note a digit only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:20, solved with the Nomeku Method.\nGift idea for a sudoku fan: Nomeku 100, 100 printable puzzles from Mini to Extreme → nomeku.com/gift\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
-   }
-  },
   {
    "id": "sw-2026-12-14-1000",
    "slot": "2026-12-14T10:00:00-03:00",
@@ -569,143 +421,157 @@
    }
   },
   {
-   "id": "b6-07",
+   "id": "sw-2026-12-19-1000",
    "slot": "2026-12-19T10:00:00-03:00",
-   "video": "s605-single",
-   "format": "single",
-   "theme": "gold",
-   "batch": "b6",
-   "test": "opening",
-   "length_s": 19.63,
+   "video": "nomeku-sw-emoji-sealife-dark-s91136",
+   "format": "sweep",
+   "family": "emoji",
+   "digits": "sealife",
+   "theme": "dark",
+   "kind": "experiment",
+   "hook": "Sudoku… under the sea.",
+   "batch": "sw261217",
+   "length_s": 24.43,
    "offer": false,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "arm": "pr",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@54ff72f716282ceb26279cded8363c1f0b3577f9/videos/2026-12/nomeku-b6-605-single-pr.mp4",
-    "title": "Only one cell can hold the 4. Can you find it in 3 seconds?",
-    "text": "3 other 4s block every other empty cell of the box: a digit can't repeat in a row, a column or a box. That one cell gets the note.\nExtreme sudoku, solved with the Nomeku Method. Every puzzle we show has exactly one solution.\nGuide: nomeku.com/guides/how-to-solve-sudoku-without-guessing\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": null
-   },
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "arm": "pf",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@54ff72f716282ceb26279cded8363c1f0b3577f9/videos/2026-12/nomeku-b6-605-single-pf.mp4",
-    "text": "Only ONE cell in the highlighted box can hold the 4. Did you find it in 3 seconds?\n\n3 other 4s block every other empty cell, because a digit can't repeat in a row, a column or a box. That one cell gets the note.\n\nExtreme sudoku, solved with the Nomeku Method. Every puzzle we show has exactly one solution. Play free at nomeku.com (link in bio).\n\nComment your time ⏱️\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@dbc6ef878d087699d3e266567a56420a7dc80015/videos/2026-12/nomeku-sw-emoji-sealife-dark-s91136.mp4",
+    "text": "Sudoku… under the sea.\n\nThe rule: a sea creature goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:28, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #emoji #logicpuzzles #braingames #satisfying",
     "text_offer": null
    }
   },
   {
-   "id": "b6-08",
+   "id": "sw-2026-12-19-1500",
    "slot": "2026-12-19T15:00:00-03:00",
-   "video": "s615-counter",
-   "format": "counter",
-   "theme": "dark",
-   "batch": "b6",
-   "test": "opening",
-   "length_s": 18.77,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "arm": "pr",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@54ff72f716282ceb26279cded8363c1f0b3577f9/videos/2026-12/nomeku-b6-615-counter-pr.mp4",
-    "text": "Never write a wrong answer in a sudoku again.\n\nNo answers until they're proven. Write notes only where a digit fits in 1 or 2 cells of a box, and keep going until every empty cell holds one note. Then write all 49 answers in one sweep. Zero mistakes, zero guesses.\n\nExtreme sudoku, solved with the Nomeku Method. Every puzzle we show has exactly one solution. Play free at nomeku.com (link in bio).\n\nSave this for your next puzzle 🔖\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "b6-09",
-   "slot": "2026-12-19T21:00:00-03:00",
-   "video": "k051-book",
-   "format": "book",
-   "theme": "dark",
-   "batch": "b6",
-   "test": "opening",
-   "length_s": 20.24,
-   "offer": true,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "arm": "pr",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@54ff72f716282ceb26279cded8363c1f0b3577f9/videos/2026-12/nomeku-b6-051-book-pr.mp4",
-    "title": "Intermediate sudoku, notes only: puzzle 51 of 100",
-    "text": "Puzzle 51 of Nomeku 100 (Intermediate), solved with notes only: a digit goes in a box only where it fits in 1 or 2 cells, until every empty cell holds one note. Then one sweep confirms all 52 answers.\nEvery puzzle we show has exactly one solution.\nThe method: nomeku.com/method\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Puzzle 51 of Nomeku 100 (Intermediate), solved with notes only: a digit goes in a box only where it fits in 1 or 2 cells, until every empty cell holds one note. Then one sweep confirms all 52 answers.\nEvery puzzle we show has exactly one solution.\nNomeku 100, 100 printable puzzles from 6×6 Minis to Extreme (Holiday Gift Edition until Dec 24) → nomeku.com/gift\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
-   },
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "arm": "pf",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@54ff72f716282ceb26279cded8363c1f0b3577f9/videos/2026-12/nomeku-b6-051-book-pf.mp4",
-    "text": "Puzzle 51 of Nomeku 100, solved with the one method the book teaches.\n\nNote a digit only where it fits in 1 or 2 cells of a box; if it fits in 3 or more, skip that box and come back later. Each note clears its row, column and box. When every empty cell holds one note (52 here), the puzzle is solved: confirm it in one sweep. No guessing, at any level.\n\nNomeku 100 is our printable puzzle book: 100 puzzles in five stages, from 6×6 Minis to Extreme, each with exactly one solution. Play the method free at nomeku.com (link in bio).\n\nSave this for your next puzzle 🔖\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": "Puzzle 51 of Nomeku 100, solved with the one method the book teaches.\n\nNote a digit only where it fits in 1 or 2 cells of a box; if it fits in 3 or more, skip that box and come back later. Each note clears its row, column and box. When every empty cell holds one note (52 here), the puzzle is solved: confirm it in one sweep. No guessing, at any level.\n\n🎁 Nomeku 100: 100 printable puzzles in five stages, every one verified, with the method on one page. Holiday Gift Edition until Dec 24, instant PDF: nomeku.com/gift\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames"
-   }
-  },
-  {
-   "id": "b6-10",
-   "slot": "2026-12-20T10:00:00-03:00",
-   "video": "s624-threshold",
-   "format": "threshold",
-   "theme": "dark",
-   "batch": "b6",
-   "test": "opening",
-   "length_s": 19.17,
-   "offer": false,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "arm": "pf",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@4c66209246e64c3f7c691c2a3921913c39f72556/videos/2026-12/nomeku-b6-624-threshold-pf.mp4",
-    "title": "When is a sudoku actually solved? Before the first answer",
-    "text": "Note each digit only where it fits in 1 or 2 cells of a box, until every empty cell holds exactly one note: the threshold. The puzzle is solved there. The Final Pass then writes all 49 answers in one sweep.\nExtreme sudoku, solved with the Nomeku Method. Every puzzle we show has exactly one solution.\nThe method: nomeku.com/method\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": null
-   },
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "arm": "pr",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@4c66209246e64c3f7c691c2a3921913c39f72556/videos/2026-12/nomeku-b6-624-threshold-pr.mp4",
-    "text": "When is a sudoku actually solved?\n\nBefore you write a single answer. Note each digit only where it fits in 1 or 2 cells of a box, and keep going until every empty cell holds exactly one note. That's the threshold: the puzzle is solved. Then the Final Pass writes all 49 answers in one sweep.\n\nExtreme sudoku, solved with the Nomeku Method. Every puzzle we show has exactly one solution. Play free at nomeku.com (link in bio).\n\nSave this 🔖\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "b6-11",
-   "slot": "2026-12-20T15:00:00-03:00",
-   "video": "s611-pair",
-   "format": "pair",
-   "theme": "dark",
-   "batch": "b6",
-   "test": "opening",
-   "length_s": 18.02,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "arm": "pf",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@4c66209246e64c3f7c691c2a3921913c39f72556/videos/2026-12/nomeku-b6-611-pair-pf.mp4",
-    "text": "Don't know where to start on a hard sudoku?\n\nStart with one rule. Pick a digit and look at each box: if it fits in only 2 cells, note it in both. If it fits in 3 or more, skip that box for now. Here the 3 fits in just 2 cells, so both get a note.\n\nRepeat for every digit until each empty cell holds one note. Then confirm the whole board in one sweep.\n\nExtreme sudoku, solved with the Nomeku Method. Every puzzle we show has exactly one solution. Play free at nomeku.com (link in bio).\n\nSave this for your next puzzle 🔖\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "b6-12",
-   "slot": "2026-12-20T21:00:00-03:00",
-   "video": "k057-book",
-   "format": "book",
+   "video": "nomeku-sw-flags-europe-gold-s91138",
+   "format": "sweep",
+   "family": "flags",
+   "digits": "europe",
    "theme": "gold",
-   "batch": "b6",
-   "test": "opening",
-   "length_s": 20.0,
-   "offer": true,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "arm": "pf",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@4c66209246e64c3f7c691c2a3921913c39f72556/videos/2026-12/nomeku-b6-057-book-pf.mp4",
-    "title": "Puzzle 57 of 100: solved without a single guess (Intermediate sudoku)",
-    "text": "Puzzle 57 of Nomeku 100 (Intermediate), solved with notes only: a digit goes in a box only where it fits in 1 or 2 cells, until every empty cell holds one note. Then one sweep confirms all 52 answers.\nEvery puzzle we show has exactly one solution.\nThe method: nomeku.com/method\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Puzzle 57 of Nomeku 100 (Intermediate), solved with notes only: a digit goes in a box only where it fits in 1 or 2 cells, until every empty cell holds one note. Then one sweep confirms all 52 answers.\nEvery puzzle we show has exactly one solution.\nNomeku 100, 100 printable puzzles from 6×6 Minis to Extreme (Holiday Gift Edition until Dec 24) → nomeku.com/gift\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
-   },
+   "kind": "proven",
+   "hook": "Sudoku for geography nerds.",
+   "batch": "sw261217",
+   "length_s": 24.37,
+   "offer": false,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "arm": "pr",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@4c66209246e64c3f7c691c2a3921913c39f72556/videos/2026-12/nomeku-b6-057-book-pr.mp4",
-    "text": "Puzzle 57 of Nomeku 100, solved with the one method the book teaches.\n\nNote a digit only where it fits in 1 or 2 cells of a box; if it fits in 3 or more, skip that box and come back later. Each note clears its row, column and box. When every empty cell holds one note (52 here), the puzzle is solved: confirm it in one sweep. No guessing, at any level.\n\nNomeku 100 is our printable puzzle book: 100 puzzles in five stages, from 6×6 Minis to Extreme, each with exactly one solution. Play the method free at nomeku.com (link in bio).\n\nSave this for your next puzzle 🔖\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": "Puzzle 57 of Nomeku 100, solved with the one method the book teaches.\n\nNote a digit only where it fits in 1 or 2 cells of a box; if it fits in 3 or more, skip that box and come back later. Each note clears its row, column and box. When every empty cell holds one note (52 here), the puzzle is solved: confirm it in one sweep. No guessing, at any level.\n\n🎁 Nomeku 100: 100 printable puzzles in five stages, every one verified, with the method on one page. Holiday Gift Edition until Dec 24, instant PDF: nomeku.com/gift\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@dbc6ef878d087699d3e266567a56420a7dc80015/videos/2026-12/nomeku-sw-flags-europe-gold-s91138.mp4",
+    "text": "Sudoku for geography nerds.\n\nThe rule: a flag goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:53, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #flags #geography #logicpuzzles #braingames",
+    "text_offer": null
+   }
+  },
+  {
+   "id": "sw-2026-12-19-2100",
+   "slot": "2026-12-19T21:00:00-03:00",
+   "video": "nomeku-sw-gold-standard-gold-s91139",
+   "format": "sweep",
+   "family": "gold",
+   "digits": "standard",
+   "theme": "gold",
+   "kind": "proven",
+   "hook": "Solved before the first answer.",
+   "batch": "sw261217",
+   "length_s": 24.83,
+   "offer": true,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@dbc6ef878d087699d3e266567a56420a7dc80015/videos/2026-12/nomeku-sw-gold-standard-gold-s91139.mp4",
+    "text": "Solved before the first answer.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 4:00, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
+    "text_offer": "Solved before the first answer.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 4:00, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n🎁 Want 100 more? Nomeku 100: 100 printable puzzles, Mini to Extreme, every one verified, with the method on one page. nomeku.com/gift\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames"
+   },
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@dbc6ef878d087699d3e266567a56420a7dc80015/videos/2026-12/nomeku-sw-gold-standard-gold-s91139.mp4",
+    "title": "Solved before the first answer. Extreme sudoku, solved with notes only",
+    "text": "Note a digit only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 4:00, solved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
+    "text_offer": "Note a digit only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 4:00, solved with the Nomeku Method.\nGift idea for a sudoku fan: Nomeku 100, 100 printable puzzles from Mini to Extreme → nomeku.com/gift\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
+   }
+  },
+  {
+   "id": "sw-2026-12-20-1000",
+   "slot": "2026-12-20T10:00:00-03:00",
+   "video": "nomeku-sw-std-standard-dark-s91141",
+   "format": "sweep",
+   "family": "std",
+   "digits": "standard",
+   "theme": "dark",
+   "kind": "proven",
+   "hook": "3:13. Not one guess.",
+   "batch": "sw261217",
+   "length_s": 25.03,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-std-standard-dark-s91141.mp4",
+    "text": "3:13. Not one guess.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:13, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
+    "text_offer": null
+   }
+  },
+  {
+   "id": "sw-2026-12-20-1500",
+   "slot": "2026-12-20T15:00:00-03:00",
+   "video": "nomeku-sw-flags-america-dark-s91142",
+   "format": "sweep",
+   "family": "flags",
+   "digits": "america",
+   "theme": "dark",
+   "kind": "proven",
+   "hook": "Sudoku… with flags.",
+   "batch": "sw261217",
+   "length_s": 24.93,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-flags-america-dark-s91142.mp4",
+    "text": "Sudoku… with flags.\n\nThe rule: a flag goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:32, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #flags #geography #logicpuzzles #braingames",
+    "text_offer": null
+   }
+  },
+  {
+   "id": "sw-2026-12-20-1800",
+   "slot": "2026-12-20T18:00:00-03:00",
+   "video": "nomeku-sw-gold-standard-gold-s91145",
+   "format": "sweep",
+   "family": "gold",
+   "digits": "standard",
+   "theme": "gold",
+   "kind": "proven",
+   "hook": "Extreme. 3:33. Zero guesses.",
+   "batch": "sw261217",
+   "length_s": 24.5,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-gold-standard-gold-s91145.mp4",
+    "text": "Extreme. 3:33. Zero guesses.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:33, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
+    "text_offer": null
+   }
+  },
+  {
+   "id": "sw-2026-12-20-2100",
+   "slot": "2026-12-20T21:00:00-03:00",
+   "video": "nomeku-sw-flags-sudokuct-gold-s91146",
+   "format": "sweep",
+   "family": "flags",
+   "digits": "sudokuct",
+   "theme": "gold",
+   "kind": "proven",
+   "hook": "Nine flags. One rule.",
+   "batch": "sw261217",
+   "length_s": 24.9,
+   "offer": true,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-flags-sudokuct-gold-s91146.mp4",
+    "text": "Nine flags. One rule.\n\nThe rule: a flag goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:01, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #flags #geography #logicpuzzles #braingames",
+    "text_offer": "Nine flags. One rule.\n\nThe rule: a flag goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:01, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n🎁 Want 100 more? Nomeku 100: 100 printable puzzles, Mini to Extreme, every one verified, with the method on one page. nomeku.com/gift\n\n#sudoku #flags #geography #logicpuzzles #braingames"
+   },
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-flags-sudokuct-gold-s91146.mp4",
+    "title": "Nine flags. One rule. Extreme sudoku, solved with notes only",
+    "text": "Note a flag only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:01, solved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
+    "text_offer": "Note a flag only where it fits in 1 or 2 cells of a box. 3 or more? Skip it and come back. One note in every empty cell = solved. Then one Final Pass.\nExtreme sudoku, 3:01, solved with the Nomeku Method.\nGift idea for a sudoku fan: Nomeku 100, 100 printable puzzles from Mini to Extreme → nomeku.com/gift\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
    }
   },
   {
