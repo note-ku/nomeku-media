@@ -1,159 +1,9 @@
 {
  "about": "Posts planned for Buffer. The daily task (08:37 ART) schedules every post whose slot is in the next 3 days and whose video link is not in Buffer yet, up to 10 scheduled posts per channel (Buffer Free). Offer texts are used only when \"offer_live\" is true (set it to true in the same chat that puts the Nomeku 100 buy links on nomeku.com/gift; the task reads no web page). Posts with \"trial\": true are Instagram trial reels, saved as Buffer drafts. Arms: pf = payoff-first opening, pr = problem-first (growth-lab.md).",
  "offer_live": true,
- "batch": "sw261223",
- "made": "2026-12-23",
+ "batch": "sw261225",
+ "made": "2026-12-25",
  "posts": [
-  {
-   "id": "sw-2026-12-20-1000",
-   "slot": "2026-12-20T10:00:00-03:00",
-   "video": "nomeku-sw-std-standard-dark-s91141",
-   "format": "sweep",
-   "family": "std",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "proven",
-   "hook": "3:13. Not one guess.",
-   "batch": "sw261217",
-   "length_s": 25.03,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-std-standard-dark-s91141.mp4",
-    "text": "3:13. Not one guess.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:13, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "sw-2026-12-20-1500",
-   "slot": "2026-12-20T15:00:00-03:00",
-   "video": "nomeku-sw-flags-america-dark-s91142",
-   "format": "sweep",
-   "family": "flags",
-   "digits": "america",
-   "theme": "dark",
-   "kind": "proven",
-   "hook": "Sudoku… with flags.",
-   "batch": "sw261217",
-   "length_s": 24.93,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-flags-america-dark-s91142.mp4",
-    "text": "Sudoku… with flags.\n\nThe rule: a flag goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:32, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #flags #geography #logicpuzzles #braingames",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "sw-2026-12-20-1800",
-   "slot": "2026-12-20T18:00:00-03:00",
-   "video": "nomeku-sw-gold-standard-gold-s91145",
-   "format": "sweep",
-   "family": "gold",
-   "digits": "standard",
-   "theme": "gold",
-   "kind": "proven",
-   "hook": "Extreme. 3:33. Zero guesses.",
-   "batch": "sw261217",
-   "length_s": 24.5,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0a09e2bcc96fc3b271aa8147dffd2d73ceaad676/videos/2026-12/nomeku-sw-gold-standard-gold-s91145.mp4",
-    "text": "Extreme. 3:33. Zero guesses.\n\nThe rule: a digit goes in as a note only where it fits in 1 or 2 cells of a box. 3 or more? Skip that box and come back. When every empty cell holds exactly one note, the puzzle is solved: one Final Pass confirms the whole board.\n\nExtreme sudoku, 3:33, zero guesses. Solved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\nComment NOTE and I'll send you a free puzzle ✍️\n\n#sudoku #sudokutips #sudokupuzzle #logicpuzzles #braingames",
-    "text_offer": null
-   }
-  },
-  {
-   "id": "v3-2026-12-20-2100",
-   "slot": "2026-12-20T21:00:00-03:00",
-   "video": "nomeku-v3-A-which-number",
-   "format": "v3",
-   "family": "v3-which-number",
-   "theme": "dark",
-   "kind": "test",
-   "hook": "Which number is missing?",
-   "batch": "v3-1219",
-   "length_s": 18.0,
-   "offer": false,
-   "replaced": "sw-2026-12-20-2100",
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@202b74e2997debf5b629f4c6327abebbe9546b21/videos/2026-12/nomeku-v3-A-which-number.mp4",
-    "text": "Which number is missing? 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@202b74e2997debf5b629f4c6327abebbe9546b21/videos/2026-12/nomeku-v3-A-which-number.mp4",
-    "title": "Which number is missing? Then an Extreme sudoku solved with notes only",
-    "text": "Find the missing number, then watch an Extreme sudoku solved with notes only: note a digit only where it fits in 1 or 2 cells of a box. One note in every empty cell = solved. Then one Final Pass.\nSolved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
-   }
-  },
-  {
-   "id": "sw-2026-12-21-1000",
-   "slot": "2026-12-21T10:00:00-03:00",
-   "video": "nomeku-v3a-s91158",
-   "format": "v3",
-   "family": "v3a",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "Find the missing number.",
-   "batch": "sw261220",
-   "length_s": 18.0,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@3cd531ec4e1d2e360315432b4709e1ab3f9eec34/videos/2026-12/nomeku-v3a-s91158.mp4",
-    "text": "Find the missing number. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
-    "text_offer": "Find the missing number. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
-   }
-  },
-  {
-   "id": "sw-2026-12-21-1500",
-   "slot": "2026-12-21T15:00:00-03:00",
-   "video": "nomeku-v3b-s91159",
-   "format": "v3",
-   "family": "v3b",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "This is why you never guess:",
-   "batch": "sw261220",
-   "length_s": 18.37,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@3cd531ec4e1d2e360315432b4709e1ab3f9eec34/videos/2026-12/nomeku-v3b-s91159.mp4",
-    "text": "This is why you never guess:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
-    "text_offer": "This is why you never guess:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
-   }
-  },
-  {
-   "id": "v3-2026-12-21-2100",
-   "slot": "2026-12-21T21:00:00-03:00",
-   "video": "nomeku-v3-B-guess-or-notes",
-   "format": "v3",
-   "family": "v3-guess-or-notes",
-   "theme": "dark",
-   "kind": "test",
-   "hook": "Guessing in sudoku ends like this:",
-   "batch": "v3-1219",
-   "length_s": 18.37,
-   "offer": false,
-   "replaced": "sw-2026-12-21-2100",
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@202b74e2997debf5b629f4c6327abebbe9546b21/videos/2026-12/nomeku-v3-B-guess-or-notes.mp4",
-    "text": "Guess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 28 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box. When every empty cell holds one note, one Final Pass confirms the board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@202b74e2997debf5b629f4c6327abebbe9546b21/videos/2026-12/nomeku-v3-B-guess-or-notes.mp4",
-    "title": "Guessing in sudoku ends like this (real Extreme puzzle)",
-    "text": "Guessing in sudoku: a 50/50, 28 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
-   }
-  },
   {
    "id": "sw-2026-12-22-1000",
    "slot": "2026-12-22T10:00:00-03:00",
@@ -547,6 +397,140 @@
     "title": "Guessing works… until this (real Extreme sudoku)",
     "text": "Guessing in sudoku: a 50/50, 25 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
     "text_offer": "Guessing in sudoku: a 50/50, 25 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
+   }
+  },
+  {
+   "id": "sw-2026-12-27-1000",
+   "slot": "2026-12-27T10:00:00-03:00",
+   "video": "nomeku-v3a-s91198",
+   "format": "v3",
+   "family": "v3a",
+   "digits": "standard",
+   "theme": "dark",
+   "kind": "v3",
+   "hook": "Look closer. One is missing.",
+   "batch": "sw261225",
+   "length_s": 18.0,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@b9e58f5a50d99d7ffd9d30de45aee20db7745823/videos/2026-12/nomeku-v3a-s91198.mp4",
+    "text": "Look closer. One is missing. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
+    "text_offer": "Look closer. One is missing. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
+   }
+  },
+  {
+   "id": "sw-2026-12-27-1500",
+   "slot": "2026-12-27T15:00:00-03:00",
+   "video": "nomeku-v3b-s91200",
+   "format": "v3",
+   "family": "v3b",
+   "digits": "standard",
+   "theme": "dark",
+   "kind": "v3",
+   "hook": "Why you keep erasing:",
+   "batch": "sw261225",
+   "length_s": 18.37,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@b9e58f5a50d99d7ffd9d30de45aee20db7745823/videos/2026-12/nomeku-v3b-s91200.mp4",
+    "text": "Why you keep erasing:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 29 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
+    "text_offer": "Why you keep erasing:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 29 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
+   }
+  },
+  {
+   "id": "sw-2026-12-27-2100",
+   "slot": "2026-12-27T21:00:00-03:00",
+   "video": "nomeku-v3a-s91201",
+   "format": "v3",
+   "family": "v3a",
+   "digits": "standard",
+   "theme": "dark",
+   "kind": "v3",
+   "hook": "Only one number fits here.",
+   "batch": "sw261225",
+   "length_s": 18.0,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@b9e58f5a50d99d7ffd9d30de45aee20db7745823/videos/2026-12/nomeku-v3a-s91201.mp4",
+    "text": "Only one number fits here. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
+    "text_offer": "Only one number fits here. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
+   },
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@b9e58f5a50d99d7ffd9d30de45aee20db7745823/videos/2026-12/nomeku-v3a-s91201.mp4",
+    "title": "Only one number fits here. Then an Extreme sudoku solved with notes only",
+    "text": "Find the missing number, then watch an Extreme sudoku solved with notes only: note a digit only where it fits in 1 or 2 cells of a box. One note in every empty cell = solved. Then one Final Pass.\nSolved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
+    "text_offer": "Find the missing number, then watch an Extreme sudoku solved with notes only: note a digit only where it fits in 1 or 2 cells of a box. One note in every empty cell = solved. Then one Final Pass.\nSolved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
+   }
+  },
+  {
+   "id": "sw-2026-12-28-1000",
+   "slot": "2026-12-28T10:00:00-03:00",
+   "video": "nomeku-v3b-s91202",
+   "format": "v3",
+   "family": "v3b",
+   "digits": "standard",
+   "theme": "dark",
+   "kind": "v3",
+   "hook": "The real cost of a guess:",
+   "batch": "sw261225",
+   "length_s": 18.37,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3b-s91202.mp4",
+    "text": "The real cost of a guess:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
+    "text_offer": "The real cost of a guess:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
+   }
+  },
+  {
+   "id": "sw-2026-12-28-1500",
+   "slot": "2026-12-28T15:00:00-03:00",
+   "video": "nomeku-v3a-s91203",
+   "format": "v3",
+   "family": "v3a",
+   "digits": "standard",
+   "theme": "dark",
+   "kind": "v3",
+   "hook": "Fill the box. Fast.",
+   "batch": "sw261225",
+   "length_s": 18.0,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3a-s91203.mp4",
+    "text": "Fill the box. Fast. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
+    "text_offer": "Fill the box. Fast. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
+   }
+  },
+  {
+   "id": "sw-2026-12-28-2100",
+   "slot": "2026-12-28T21:00:00-03:00",
+   "video": "nomeku-v3b-s91204",
+   "format": "v3",
+   "family": "v3b",
+   "digits": "standard",
+   "theme": "dark",
+   "kind": "v3",
+   "hook": "One guess. One dead end:",
+   "batch": "sw261225",
+   "length_s": 18.37,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3b-s91204.mp4",
+    "text": "One guess. One dead end:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
+    "text_offer": "One guess. One dead end:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
+   },
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3b-s91204.mp4",
+    "title": "One guess. One dead end (real Extreme sudoku)",
+    "text": "Guessing in sudoku: a 50/50, 26 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
+    "text_offer": "Guessing in sudoku: a 50/50, 26 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
    }
   }
  ]
