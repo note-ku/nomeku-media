@@ -286,232 +286,290 @@
    }
   },
   {
-   "id": "sw-2026-12-27-2100",
-   "slot": "2026-12-27T21:00:00-03:00",
-   "video": "nomeku-v3a-s91201",
-   "format": "v3",
-   "family": "v3a",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "Only one number fits here.",
-   "batch": "sw261225",
-   "length_s": 18.0,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@b9e58f5a50d99d7ffd9d30de45aee20db7745823/videos/2026-12/nomeku-v3a-s91201.mp4",
-    "text": "Only one number fits here. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
-    "text_offer": "Only one number fits here. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@b9e58f5a50d99d7ffd9d30de45aee20db7745823/videos/2026-12/nomeku-v3a-s91201.mp4",
-    "title": "Only one number fits here. Then an Extreme sudoku solved with notes only",
-    "text": "Find the missing number, then watch an Extreme sudoku solved with notes only: note a digit only where it fits in 1 or 2 cells of a box. One note in every empty cell = solved. Then one Final Pass.\nSolved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Find the missing number, then watch an Extreme sudoku solved with notes only: note a digit only where it fits in 1 or 2 cells of a box. One note in every empty cell = solved. Then one Final Pass.\nSolved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
-   }
-  },
-  {
-   "id": "sw-2026-12-28-1000",
-   "slot": "2026-12-28T10:00:00-03:00",
-   "video": "nomeku-v3b-s91202",
-   "format": "v3",
-   "family": "v3b",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "The real cost of a guess:",
-   "batch": "sw261225",
-   "length_s": 18.37,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3b-s91202.mp4",
-    "text": "The real cost of a guess:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
-    "text_offer": "The real cost of a guess:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
-   }
-  },
-  {
-   "id": "sw-2026-12-28-1500",
+   "id": "v4-2026-12-28-1500",
    "slot": "2026-12-28T15:00:00-03:00",
-   "video": "nomeku-v3a-s91203",
+   "video": "nomeku-v4-05-styles",
    "format": "v3",
-   "family": "v3a",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "Fill the box. Fast.",
-   "batch": "sw261225",
-   "length_s": 18.0,
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Same sudoku, eight looks. Pick one 👇",
    "offer": false,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3a-s91203.mp4",
-    "text": "Fill the box. Fast. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
-    "text_offer": "Fill the box. Fast. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-05-styles.mp4",
+    "text": "Same sudoku, eight looks. Pick one 👇\n\nWhich one would you play? Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying",
+    "text_offer": "Same sudoku, eight looks. Pick one 👇\n\nWhich one would you play? Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
    }
   },
   {
-   "id": "sw-2026-12-28-2100",
+   "id": "v4-2026-12-28-2100",
    "slot": "2026-12-28T21:00:00-03:00",
-   "video": "nomeku-v3b-s91204",
+   "video": "nomeku-v4-09-one-way",
    "format": "v3",
-   "family": "v3b",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "One guess. One dead end:",
-   "batch": "sw261225",
-   "length_s": 18.37,
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "81 tiles and only one way they fit.",
    "offer": false,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3b-s91204.mp4",
-    "text": "One guess. One dead end:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
-    "text_offer": "One guess. One dead end:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-09-one-way.mp4",
+    "text": "81 tiles and only one way they fit.\n\nEvery Nomeku sudoku has exactly one solution, so you never have to guess. Did you spot where the last tile goes? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying",
+    "text_offer": "81 tiles and only one way they fit.\n\nEvery Nomeku sudoku has exactly one solution, so you never have to guess. Did you spot where the last tile goes? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
    },
    "youtube": {
     "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1558d09d80b698cd168ac59af8ce0ec13b5da077/videos/2026-12/nomeku-v3b-s91204.mp4",
-    "title": "One guess. One dead end (real Extreme sudoku)",
-    "text": "Guessing in sudoku: a 50/50, 26 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Guessing in sudoku: a 50/50, 26 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-09-one-way.mp4",
+    "title": "81 tiles. Only one way they fit.",
+    "text": "81 tiles and only one way they fit. Every Nomeku sudoku has exactly one solution, so you never have to guess. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "81 tiles and only one way they fit. Every Nomeku sudoku has exactly one solution, so you never have to guess. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
    }
   },
   {
-   "id": "sw-2026-12-29-1000",
-   "slot": "2026-12-29T10:00:00-03:00",
-   "video": "nomeku-v3a-s91209",
-   "format": "v3",
-   "family": "v3a",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "The box needs one more.",
-   "batch": "sw261227",
-   "length_s": 18.0,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1b6b1c3e61e16fb8622d129987fe78b7115b8cd7/videos/2026-12/nomeku-v3a-s91209.mp4",
-    "text": "The box needs one more. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
-    "text_offer": "The box needs one more. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
-   }
-  },
-  {
-   "id": "sw-2026-12-29-1500",
+   "id": "v4-2026-12-29-1500",
    "slot": "2026-12-29T15:00:00-03:00",
-   "video": "nomeku-v3b-s91216",
+   "video": "nomeku-v4-10-testers",
    "format": "v3",
-   "family": "v3b",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "Guessed wrong? Erase it all:",
-   "batch": "sw261227",
-   "length_s": 18.37,
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "We need people with Android to test Nomeku before it opens on Google Play.",
    "offer": false,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1b6b1c3e61e16fb8622d129987fe78b7115b8cd7/videos/2026-12/nomeku-v3b-s91216.mp4",
-    "text": "Guessed wrong? Erase it all:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 24 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
-    "text_offer": "Guessed wrong? Erase it all:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 24 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-10-testers.mp4",
+    "text": "We need people with Android to test Nomeku before it opens on Google Play.\n\nIt is free: install it, keep it for 14 days and play whenever you like. Leave your Gmail at nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). Do you know someone who loves sudoku? Send it to them 👇\n\n#sudoku #android #betatesters #puzzle #sudokulovers",
+    "text_offer": "We need people with Android to test Nomeku before it opens on Google Play.\n\nIt is free: install it, keep it for 14 days and play whenever you like. Leave your Gmail at nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). Do you know someone who loves sudoku? Send it to them 👇\n\n#sudoku #android #betatesters #puzzle #sudokulovers"
    }
   },
   {
-   "id": "sw-2026-12-29-2100",
+   "id": "v4-2026-12-29-2100",
    "slot": "2026-12-29T21:00:00-03:00",
-   "video": "nomeku-v3a-s91219",
+   "video": "nomeku-v4-03-boards",
    "format": "v3",
-   "family": "v3a",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "You vs. this box.",
-   "batch": "sw261227",
-   "length_s": 18.0,
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "This sudoku is one tile of a bigger sudoku.",
    "offer": false,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1b6b1c3e61e16fb8622d129987fe78b7115b8cd7/videos/2026-12/nomeku-v3a-s91219.mp4",
-    "text": "You vs. this box. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
-    "text_offer": "You vs. this box. 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-03-boards.mp4",
+    "text": "This sudoku is one tile of a bigger sudoku.\n\n400 levels fill 8 giant boards, one solved puzzle at a time. How many would you finish? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #mobilegame",
+    "text_offer": "This sudoku is one tile of a bigger sudoku.\n\n400 levels fill 8 giant boards, one solved puzzle at a time. How many would you finish? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #mobilegame"
    },
    "youtube": {
     "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@1b6b1c3e61e16fb8622d129987fe78b7115b8cd7/videos/2026-12/nomeku-v3a-s91219.mp4",
-    "title": "You vs. this box. Then an Extreme sudoku solved with notes only",
-    "text": "Find the missing number, then watch an Extreme sudoku solved with notes only: note a digit only where it fits in 1 or 2 cells of a box. One note in every empty cell = solved. Then one Final Pass.\nSolved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Find the missing number, then watch an Extreme sudoku solved with notes only: note a digit only where it fits in 1 or 2 cells of a box. One note in every empty cell = solved. Then one Final Pass.\nSolved with the Nomeku Method.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-05-styles.mp4",
+    "title": "Same sudoku. Pick one.",
+    "text": "Same sudoku, eight looks. Which one would you play? Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "Same sudoku, eight looks. Which one would you play? Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
    }
   },
   {
-   "id": "sw-2026-12-30-1000",
-   "slot": "2026-12-30T10:00:00-03:00",
-   "video": "nomeku-v3b-s91221",
-   "format": "v3",
-   "family": "v3b",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "It looks right. It's not:",
-   "batch": "sw261227",
-   "length_s": 18.37,
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@c8e0f205a80880b50bc5bb727800df2f11ea09a1/videos/2026-12/nomeku-v3b-s91221.mp4",
-    "text": "It looks right. It's not:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 21 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
-    "text_offer": "It looks right. It's not:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 21 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
-   }
-  },
-  {
-   "id": "sw-2026-12-30-1500",
+   "id": "v4-2026-12-30-1500",
    "slot": "2026-12-30T15:00:00-03:00",
-   "video": "nomeku-v3a-s91223",
+   "video": "nomeku-v4-02-scan",
    "format": "v3",
-   "family": "v3a",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "Which number is missing?",
-   "batch": "sw261227",
-   "length_s": 18.0,
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Stuck on a printed sudoku? Point your phone at it.",
    "offer": false,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@c8e0f205a80880b50bc5bb727800df2f11ea09a1/videos/2026-12/nomeku-v3a-s91223.mp4",
-    "text": "Which number is missing? 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers",
-    "text_offer": "Which number is missing? 👇 Comment your answer before the end.\n\nThen watch this Extreme sudoku solved with notes only: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board. Zero guesses.\n\nSolved with the Nomeku Method. Play free at nomeku.com (link in bio).\n\n#sudoku #puzzle #brainteaser #logicpuzzles #sudokulovers"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-02-scan.mp4",
+    "text": "Stuck on a printed sudoku? Point your phone at it.\n\nNomeku reads the page and you finish it with notes only, no guessing. Save this for the next one that beats you 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps",
+    "text_offer": "Stuck on a printed sudoku? Point your phone at it.\n\nNomeku reads the page and you finish it with notes only, no guessing. Save this for the next one that beats you 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps"
    }
   },
   {
-   "id": "sw-2026-12-30-2100",
+   "id": "v4-2026-12-30-2100",
    "slot": "2026-12-30T21:00:00-03:00",
-   "video": "nomeku-v3b-s91225",
+   "video": "nomeku-v4-04-chain",
    "format": "v3",
-   "family": "v3b",
-   "digits": "standard",
-   "theme": "dark",
-   "kind": "v3",
-   "hook": "Guessing in sudoku ends like this:",
-   "batch": "sw261227",
-   "length_s": 18.37,
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "One move, and 16 notes are gone.",
    "offer": false,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@c8e0f205a80880b50bc5bb727800df2f11ea09a1/videos/2026-12/nomeku-v3b-s91225.mp4",
-    "text": "Guessing in sudoku ends like this:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper",
-    "text_offer": "Guessing in sudoku ends like this:\n\nGuess or notes? Comment below 👇\n\nGuessing in a real Extreme sudoku: a 50/50, 26 cells that look right, then a cell where no digit fits. Erase everything.\n\nThe Nomeku Method never guesses: a digit becomes a note only where it fits in 1 or 2 cells of a box. When every empty cell holds exactly one note, one Final Pass confirms the whole board.\n\nPlay free at nomeku.com (link in bio).\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #pencilandpaper"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-04-chain.mp4",
+    "text": "One move, and 16 notes are gone.\n\nEach note that settles rules out the next one. Have you ever had a chain this long? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying",
+    "text_offer": "One move, and 16 notes are gone.\n\nEach note that settles rules out the next one. Have you ever had a chain this long? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
    },
    "youtube": {
     "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@c8e0f205a80880b50bc5bb727800df2f11ea09a1/videos/2026-12/nomeku-v3b-s91225.mp4",
-    "title": "Guessing in sudoku ends like this (real Extreme sudoku)",
-    "text": "Guessing in sudoku: a 50/50, 26 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts",
-    "text_offer": "Guessing in sudoku: a 50/50, 26 cells that look right, then a dead end. The Nomeku Method never guesses: note a digit only where it fits in 1 or 2 cells of a box, then one Final Pass.\nPlay free: nomeku.com/youtube\n#sudoku #shorts"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-10-testers.mp4",
+    "title": "We need people with Android to test this sudoku",
+    "text": "Test Nomeku on Android before it opens on Google Play. Free: install it, keep it for 14 days and play whenever you like. Leave your Gmail: nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). #sudoku #shorts",
+    "text_offer": "Test Nomeku on Android before it opens on Google Play. Free: install it, keep it for 14 days and play whenever you like. Leave your Gmail: nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-2026-12-31-1500",
+   "slot": "2026-12-31T15:00:00-03:00",
+   "video": "nomeku-v4-07-until-the-9",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Don’t blink until the 9.",
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-07-until-the-9.mp4",
+    "text": "Don’t blink until the 9.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying",
+    "text_offer": "Don’t blink until the 9.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   }
+  },
+  {
+   "id": "v4-2026-12-31-2100",
+   "slot": "2026-12-31T21:00:00-03:00",
+   "video": "nomeku-v4-03-boards",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "This sudoku is one tile of a bigger sudoku",
+   "offer": false,
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-03-boards.mp4",
+    "title": "This sudoku is one tile of a bigger sudoku",
+    "text": "This sudoku is one tile of a bigger sudoku. 400 levels fill 8 giant boards. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "This sudoku is one tile of a bigger sudoku. 400 levels fill 8 giant boards. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-2027-01-01-1500",
+   "slot": "2027-01-01T15:00:00-03:00",
+   "video": "nomeku-v4-06-race",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Can you beat this time?",
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-06-race.mp4",
+    "text": "Can you beat this time?\n\nFinish a sudoku, send it to a friend, and they get the same board with your time to beat. Who are you sending it to? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #challenge",
+    "text_offer": "Can you beat this time?\n\nFinish a sudoku, send it to a friend, and they get the same board with your time to beat. Who are you sending it to? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #challenge"
+   }
+  },
+  {
+   "id": "v4-2027-01-01-2100",
+   "slot": "2027-01-01T21:00:00-03:00",
+   "video": "nomeku-v4-08-tour",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "What if sudoku was invented today?",
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bf8bc193b2573b4cb69b554ed3804e3041be6941/videos/2026-12/nomeku-v4-08-tour.mp4",
+    "text": "What if sudoku was invented today?\n\nScan a printed one, fill it with notes, change the look, dare a friend, and get a new one every day. Which part would you try first? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps",
+    "text_offer": "What if sudoku was invented today?\n\nScan a printed one, fill it with notes, change the look, dare a friend, and get a new one every day. Which part would you try first? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps"
+   },
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-02-scan.mp4",
+    "title": "Stuck on a printed sudoku? Point your phone at it",
+    "text": "Stuck on a printed sudoku? Nomeku reads the page with your camera and you finish it with notes only, no guessing. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "Stuck on a printed sudoku? Nomeku reads the page with your camera and you finish it with notes only, no guessing. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-2027-01-02-2100",
+   "slot": "2027-01-02T21:00:00-03:00",
+   "video": "nomeku-v4-04-chain",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "One move. 16 notes gone.",
+   "offer": false,
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-04-chain.mp4",
+    "title": "One move. 16 notes gone.",
+    "text": "One move, and 16 notes are gone. Each note that settles rules out the next one. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "One move, and 16 notes are gone. Each note that settles rules out the next one. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-2027-01-03-2100",
+   "slot": "2027-01-03T21:00:00-03:00",
+   "video": "nomeku-v4-06-race",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Can you beat this time?",
+   "offer": false,
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-06-race.mp4",
+    "title": "Can you beat this time?",
+    "text": "Finish a sudoku, send it to a friend, and they get the same board with your time to beat. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "Finish a sudoku, send it to a friend, and they get the same board with your time to beat. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-2027-01-04-2100",
+   "slot": "2027-01-04T21:00:00-03:00",
+   "video": "nomeku-v4-07-until-the-9",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Don’t blink until the 9",
+   "offer": false,
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-07-until-the-9.mp4",
+    "title": "Don’t blink until the 9",
+    "text": "Every cell already holds one note, so one finger confirms the whole board, digit by digit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "Every cell already holds one note, so one finger confirms the whole board, digit by digit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-2027-01-05-2100",
+   "slot": "2027-01-05T21:00:00-03:00",
+   "video": "nomeku-v4-08-tour",
+   "format": "v3",
+   "series": "v4",
+   "family": "v4",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "What if sudoku was invented today?",
+   "offer": false,
+   "youtube": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bf8bc193b2573b4cb69b554ed3804e3041be6941/videos/2026-12/nomeku-v4-08-tour.mp4",
+    "title": "What if sudoku was invented today?",
+    "text": "Scan a printed sudoku, fill it with notes, change the look, dare a friend, and get a new one every day. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
+    "text_offer": "Scan a printed sudoku, fill it with notes, change the look, dare a friend, and get a new one every day. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
    }
   }
- ]
+ ],
+ "note_2026-12-27": "From Dec 27 21:00 on, the queue holds the v4 videos (the new app; series 'v4'). format stays 'v3' only so produce_sw.py counts their slots as taken. The old v3 posts from Dec 27 21:00 are drafts in Buffer."
 }
