@@ -286,288 +286,165 @@
    }
   },
   {
-   "id": "v4-2026-12-28-1500",
-   "slot": "2026-12-28T15:00:00-03:00",
-   "video": "nomeku-v4-05-styles",
+   "id": "v4-04-chain",
+   "slot": "2026-12-28T10:00:00-03:00",
+   "video": "nomeku-v4-04-chain-2",
    "format": "v3",
    "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "Same sudoku, eight looks. Pick one 👇",
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-05-styles.mp4",
-    "text": "Same sudoku, eight looks. Pick one 👇\n\nWhich one would you play? Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying",
-    "text_offer": "Same sudoku, eight looks. Pick one 👇\n\nWhich one would you play? Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
-   }
-  },
-  {
-   "id": "v4-2026-12-28-2100",
-   "slot": "2026-12-28T21:00:00-03:00",
-   "video": "nomeku-v4-09-one-way",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "81 tiles and only one way they fit.",
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-09-one-way.mp4",
-    "text": "81 tiles and only one way they fit.\n\nEvery Nomeku sudoku has exactly one solution, so you never have to guess. Did you spot where the last tile goes? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying",
-    "text_offer": "81 tiles and only one way they fit.\n\nEvery Nomeku sudoku has exactly one solution, so you never have to guess. Did you spot where the last tile goes? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-09-one-way.mp4",
-    "title": "81 tiles. Only one way they fit.",
-    "text": "81 tiles and only one way they fit. Every Nomeku sudoku has exactly one solution, so you never have to guess. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "81 tiles and only one way they fit. Every Nomeku sudoku has exactly one solution, so you never have to guess. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
-   }
-  },
-  {
-   "id": "v4-2026-12-29-1500",
-   "slot": "2026-12-29T15:00:00-03:00",
-   "video": "nomeku-v4-10-testers",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "We need people with Android to test Nomeku before it opens on Google Play.",
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-10-testers.mp4",
-    "text": "We need people with Android to test Nomeku before it opens on Google Play.\n\nIt is free: install it, keep it for 14 days and play whenever you like. Leave your Gmail at nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). Do you know someone who loves sudoku? Send it to them 👇\n\n#sudoku #android #betatesters #puzzle #sudokulovers",
-    "text_offer": "We need people with Android to test Nomeku before it opens on Google Play.\n\nIt is free: install it, keep it for 14 days and play whenever you like. Leave your Gmail at nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). Do you know someone who loves sudoku? Send it to them 👇\n\n#sudoku #android #betatesters #puzzle #sudokulovers"
-   }
-  },
-  {
-   "id": "v4-2026-12-29-2100",
-   "slot": "2026-12-29T21:00:00-03:00",
-   "video": "nomeku-v4-03-boards",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "This sudoku is one tile of a bigger sudoku.",
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-03-boards.mp4",
-    "text": "This sudoku is one tile of a bigger sudoku.\n\n400 levels fill 8 giant boards, one solved puzzle at a time. How many would you finish? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #mobilegame",
-    "text_offer": "This sudoku is one tile of a bigger sudoku.\n\n400 levels fill 8 giant boards, one solved puzzle at a time. How many would you finish? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #mobilegame"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-05-styles.mp4",
-    "title": "Same sudoku. Pick one.",
-    "text": "Same sudoku, eight looks. Which one would you play? Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "Same sudoku, eight looks. Which one would you play? Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
-   }
-  },
-  {
-   "id": "v4-2026-12-30-1500",
-   "slot": "2026-12-30T15:00:00-03:00",
-   "video": "nomeku-v4-02-scan",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "Stuck on a printed sudoku? Point your phone at it.",
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-02-scan.mp4",
-    "text": "Stuck on a printed sudoku? Point your phone at it.\n\nNomeku reads the page and you finish it with notes only, no guessing. Save this for the next one that beats you 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps",
-    "text_offer": "Stuck on a printed sudoku? Point your phone at it.\n\nNomeku reads the page and you finish it with notes only, no guessing. Save this for the next one that beats you 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps"
-   }
-  },
-  {
-   "id": "v4-2026-12-30-2100",
-   "slot": "2026-12-30T21:00:00-03:00",
-   "video": "nomeku-v4-04-chain",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
+   "fam": "chain",
    "kind": "v4",
    "batch": "v4-2026-12-27",
    "hook": "One move, and 16 notes are gone.",
    "offer": false,
+   "cover_ms": 100,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-04-chain.mp4",
-    "text": "One move, and 16 notes are gone.\n\nEach note that settles rules out the next one. Have you ever had a chain this long? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying",
-    "text_offer": "One move, and 16 notes are gone.\n\nEach note that settles rules out the next one. Have you ever had a chain this long? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bb206b2d8bd45b7b790e856e09577ee5c9ca039d/videos/2026-12/nomeku-v4-10-testers.mp4",
-    "title": "We need people with Android to test this sudoku",
-    "text": "Test Nomeku on Android before it opens on Google Play. Free: install it, keep it for 14 days and play whenever you like. Leave your Gmail: nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). #sudoku #shorts",
-    "text_offer": "Test Nomeku on Android before it opens on Google Play. Free: install it, keep it for 14 days and play whenever you like. Leave your Gmail: nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). #sudoku #shorts"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@97be0b436758b9a6072c8d050e02e0f59fabb553/videos/2026-12/nomeku-v4-04-chain-2.mp4",
+    "text": "One move, and 16 notes are gone.\n\nEach note that settles rules out the next one. Have you ever had a chain this long? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
    }
   },
   {
-   "id": "v4-2026-12-31-1500",
-   "slot": "2026-12-31T15:00:00-03:00",
-   "video": "nomeku-v4-07-until-the-9",
+   "id": "v4-05-styles",
+   "slot": "2026-12-28T15:00:00-03:00",
+   "video": "nomeku-v4-05-styles-2",
    "format": "v3",
    "series": "v4",
-   "family": "v4",
+   "fam": "versus",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Same sudoku, eight looks. Pick one 👇",
+   "offer": false,
+   "cover_ms": 800,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@97be0b436758b9a6072c8d050e02e0f59fabb553/videos/2026-12/nomeku-v4-05-styles-2.mp4",
+    "text": "Same sudoku, eight looks. Pick one 👇\n\nWhich one would you play? Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   }
+  },
+  {
+   "id": "v4-03-boards",
+   "slot": "2026-12-28T18:00:00-03:00",
+   "video": "nomeku-v4-03-boards-2",
+   "format": "v3",
+   "series": "v4",
+   "fam": "boards",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "This sudoku is one tile… …of a bigger sudoku.",
+   "offer": false,
+   "cover_ms": 500,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@97be0b436758b9a6072c8d050e02e0f59fabb553/videos/2026-12/nomeku-v4-03-boards-2.mp4",
+    "text": "This sudoku is one tile of a bigger sudoku.\n\n400 levels fill 8 giant boards, one solved puzzle at a time. How many would you finish? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #mobilegame"
+   }
+  },
+  {
+   "id": "v4-09-one-way",
+   "slot": "2026-12-28T21:00:00-03:00",
+   "video": "nomeku-v4-09-one-way",
+   "format": "v3",
+   "series": "v4",
+   "fam": "rain",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "81 tiles and only one way they fit.",
+   "offer": false,
+   "cover_ms": 0,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-09-one-way.mp4",
+    "text": "81 tiles and only one way they fit.\n\nEvery Nomeku sudoku has exactly one solution, so you never have to guess. Did you spot where the last tile goes? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
+   }
+  },
+  {
+   "id": "v4-02-scan",
+   "slot": "2026-12-29T10:00:00-03:00",
+   "video": "nomeku-v4-02-scan-2",
+   "format": "v3",
+   "series": "v4",
+   "fam": "scan",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Stuck on a printed sudoku? Point your phone at it.",
+   "offer": false,
+   "cover_ms": 950,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@7a8d278f00b9cfb9f6be39581d0dadb301e53915/videos/2026-12/nomeku-v4-02-scan-2.mp4",
+    "text": "Stuck on a printed sudoku? Point your phone at it.\n\nNomeku reads the page and you finish it with notes only, no guessing. Save this for the next one that beats you 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps"
+   }
+  },
+  {
+   "id": "v4-10-testers",
+   "slot": "2026-12-29T15:00:00-03:00",
+   "video": "nomeku-v4-10-testers-2",
+   "format": "v3",
+   "series": "v4",
+   "fam": "testers",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "We need people with Android to test Nomeku before it opens on Google Play.",
+   "offer": false,
+   "cover_ms": 1200,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@7a8d278f00b9cfb9f6be39581d0dadb301e53915/videos/2026-12/nomeku-v4-10-testers-2.mp4",
+    "text": "We need people with Android to test Nomeku before it opens on Google Play.\n\nIt is free: install it, keep it for 14 days and play whenever you like. Leave your Gmail at nomeku.com/android (not open yet in the EU, the UK, Iceland, Liechtenstein or Norway). Do you know someone who loves sudoku? Send it to them 👇\n\n#sudoku #android #betatesters #puzzle #sudokulovers"
+   }
+  },
+  {
+   "id": "v4-06-race-3",
+   "slot": "2026-12-29T18:00:00-03:00",
+   "video": "nomeku-v4-06-race-3",
+   "format": "v3",
+   "series": "v4",
+   "fam": "race-3",
+   "kind": "v4",
+   "batch": "v4-2026-12-27",
+   "hook": "Can you beat Michael?",
+   "offer": false,
+   "cover_ms": 1100,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@7a8d278f00b9cfb9f6be39581d0dadb301e53915/videos/2026-12/nomeku-v4-06-race-3.mp4",
+    "text": "Can you beat Michael?\n\nHe solved this sudoku in 2:51. Send any puzzle to anyone and they get the same board, with your time to beat. Who are you racing first? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #challenge"
+   }
+  },
+  {
+   "id": "v4-07-until-the-9",
+   "slot": "2026-12-29T21:00:00-03:00",
+   "video": "nomeku-v4-07-until-the-9-2",
+   "format": "v3",
+   "series": "v4",
+   "fam": "nine",
    "kind": "v4",
    "batch": "v4-2026-12-27",
    "hook": "Don’t blink until the 9.",
    "offer": false,
+   "cover_ms": 1700,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-07-until-the-9.mp4",
-    "text": "Don’t blink until the 9.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying",
-    "text_offer": "Don’t blink until the 9.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@606b666e49963820fdb32f3619daffeb170d619b/videos/2026-12/nomeku-v4-07-until-the-9-2.mp4",
+    "text": "Don’t blink until the 9.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
    }
   },
   {
-   "id": "v4-2026-12-31-2100",
-   "slot": "2026-12-31T21:00:00-03:00",
-   "video": "nomeku-v4-03-boards",
+   "id": "v4-08-tour-3",
+   "slot": "2026-12-30T10:00:00-03:00",
+   "video": "nomeku-v4-08-tour-3",
    "format": "v3",
    "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "This sudoku is one tile of a bigger sudoku",
-   "offer": false,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@51d41257e0b5ab65a2dda449ad56e7de68d06a1f/videos/2026-12/nomeku-v4-03-boards.mp4",
-    "title": "This sudoku is one tile of a bigger sudoku",
-    "text": "This sudoku is one tile of a bigger sudoku. 400 levels fill 8 giant boards. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "This sudoku is one tile of a bigger sudoku. 400 levels fill 8 giant boards. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
-   }
-  },
-  {
-   "id": "v4-2027-01-01-1500",
-   "slot": "2027-01-01T15:00:00-03:00",
-   "video": "nomeku-v4-06-race",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "Can you beat this time?",
-   "offer": false,
-   "instagram": {
-    "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-06-race.mp4",
-    "text": "Can you beat this time?\n\nFinish a sudoku, send it to a friend, and they get the same board with your time to beat. Who are you sending it to? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #challenge",
-    "text_offer": "Can you beat this time?\n\nFinish a sudoku, send it to a friend, and they get the same board with your time to beat. Who are you sending it to? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #challenge"
-   }
-  },
-  {
-   "id": "v4-2027-01-01-2100",
-   "slot": "2027-01-01T21:00:00-03:00",
-   "video": "nomeku-v4-08-tour",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
+   "fam": "tour-3",
    "kind": "v4",
    "batch": "v4-2026-12-27",
    "hook": "What if sudoku was invented today?",
    "offer": false,
+   "cover_ms": 1300,
    "instagram": {
     "channel": "6afb8e16ece6dfde5fed03c2",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bf8bc193b2573b4cb69b554ed3804e3041be6941/videos/2026-12/nomeku-v4-08-tour.mp4",
-    "text": "What if sudoku was invented today?\n\nScan a printed one, fill it with notes, change the look, dare a friend, and get a new one every day. Which part would you try first? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps",
-    "text_offer": "What if sudoku was invented today?\n\nScan a printed one, fill it with notes, change the look, dare a friend, and get a new one every day. Which part would you try first? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps"
-   },
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-02-scan.mp4",
-    "title": "Stuck on a printed sudoku? Point your phone at it",
-    "text": "Stuck on a printed sudoku? Nomeku reads the page with your camera and you finish it with notes only, no guessing. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "Stuck on a printed sudoku? Nomeku reads the page with your camera and you finish it with notes only, no guessing. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
-   }
-  },
-  {
-   "id": "v4-2027-01-02-2100",
-   "slot": "2027-01-02T21:00:00-03:00",
-   "video": "nomeku-v4-04-chain",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "One move. 16 notes gone.",
-   "offer": false,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-04-chain.mp4",
-    "title": "One move. 16 notes gone.",
-    "text": "One move, and 16 notes are gone. Each note that settles rules out the next one. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "One move, and 16 notes are gone. Each note that settles rules out the next one. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
-   }
-  },
-  {
-   "id": "v4-2027-01-03-2100",
-   "slot": "2027-01-03T21:00:00-03:00",
-   "video": "nomeku-v4-06-race",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "Can you beat this time?",
-   "offer": false,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e68ecdc41a1a583a46e6bfaabf9c5193a393d632/videos/2026-12/nomeku-v4-06-race.mp4",
-    "title": "Can you beat this time?",
-    "text": "Finish a sudoku, send it to a friend, and they get the same board with your time to beat. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "Finish a sudoku, send it to a friend, and they get the same board with your time to beat. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
-   }
-  },
-  {
-   "id": "v4-2027-01-04-2100",
-   "slot": "2027-01-04T21:00:00-03:00",
-   "video": "nomeku-v4-07-until-the-9",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "Don’t blink until the 9",
-   "offer": false,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e76623c25c02bad36273b11bea4b7f3798e9620f/videos/2026-12/nomeku-v4-07-until-the-9.mp4",
-    "title": "Don’t blink until the 9",
-    "text": "Every cell already holds one note, so one finger confirms the whole board, digit by digit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "Every cell already holds one note, so one finger confirms the whole board, digit by digit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
-   }
-  },
-  {
-   "id": "v4-2027-01-05-2100",
-   "slot": "2027-01-05T21:00:00-03:00",
-   "video": "nomeku-v4-08-tour",
-   "format": "v3",
-   "series": "v4",
-   "family": "v4",
-   "kind": "v4",
-   "batch": "v4-2026-12-27",
-   "hook": "What if sudoku was invented today?",
-   "offer": false,
-   "youtube": {
-    "channel": "6afb8eb5ece6dfde5fed1711",
-    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bf8bc193b2573b4cb69b554ed3804e3041be6941/videos/2026-12/nomeku-v4-08-tour.mp4",
-    "title": "What if sudoku was invented today?",
-    "text": "Scan a printed sudoku, fill it with notes, change the look, dare a friend, and get a new one every day. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts",
-    "text_offer": "Scan a printed sudoku, fill it with notes, change the look, dare a friend, and get a new one every day. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@606b666e49963820fdb32f3619daffeb170d619b/videos/2026-12/nomeku-v4-08-tour-3.mp4",
+    "text": "What if sudoku was invented today?\n\nScan a printed one, fill it with notes, finish it in one sweep, change the look, and get a new one every day. Which part would you try first? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #apps"
    }
   }
  ],
