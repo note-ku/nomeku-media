@@ -683,6 +683,35 @@
    }
   },
   {
+   "id": "v4-chain-115",
+   "slot": "2027-01-01T15:00:00-03:00",
+   "video": "nomeku-v4-chain-115",
+   "format": "v3",
+   "series": "v4",
+   "fam": "chain",
+   "look": null,
+   "pair": null,
+   "by": null,
+   "n": 227,
+   "kind": "v4",
+   "batch": "v4-2026-12-31",
+   "hook": "Touch one. Lose 15.",
+   "length_s": 11.1,
+   "cover_ms": 100,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@cf779820846149cdd1e8b06636165815072cc1fd/videos/2027-01/nomeku-v4-chain-115.mp4",
+    "text": "Touch one. Lose 15.\n\nOne move, and 15 notes are gone. Each note that settles rules out the next one. Have you ever had a chain this long? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@cf779820846149cdd1e8b06636165815072cc1fd/videos/2027-01/nomeku-v4-chain-115.mp4",
+    "title": "Touch one. Lose 15.",
+    "text": "One move, and 15 notes are gone. Each note that settles rules out the next one. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
    "id": "v4-look-111",
    "slot": "2027-01-01T18:00:00-03:00",
    "video": "nomeku-v4-look-111",
@@ -709,6 +738,38 @@
     "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@4488789ed3ec8bf1d94a5ccbf2222ebe721a8dfa/videos/2027-01/nomeku-v4-look-111.mp4",
     "title": "Every number is a sea animal.",
     "text": "Same rules, zero guesses: fill the board with notes, then one sweep per sea animal. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-versus-116",
+   "slot": "2027-01-01T21:00:00-03:00",
+   "video": "nomeku-v4-versus-116",
+   "format": "v3",
+   "series": "v4",
+   "fam": "versus",
+   "look": null,
+   "pair": [
+    "Fruit",
+    "Sea life"
+   ],
+   "by": null,
+   "n": 80,
+   "kind": "v4",
+   "batch": "v4-2026-12-31",
+   "hook": "Pick one. 1 or 2?",
+   "length_s": 7.7,
+   "cover_ms": 800,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@cf779820846149cdd1e8b06636165815072cc1fd/videos/2027-01/nomeku-v4-versus-116.mp4",
+    "text": "Pick one. 1 or 2?\n\n1 is Fruit, 2 is Sea life. The same sudoku, the same single solution. 1 or 2? Tell me below 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@cf779820846149cdd1e8b06636165815072cc1fd/videos/2027-01/nomeku-v4-versus-116.mp4",
+    "title": "Pick one. 1 or 2?",
+    "text": "1 is Fruit, 2 is Sea life. The same sudoku, the same single solution. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
    }
   },
   {
