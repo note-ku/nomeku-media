@@ -683,6 +683,35 @@
    }
   },
   {
+   "id": "v4-look-117",
+   "slot": "2027-01-01T15:00:00-03:00",
+   "video": "nomeku-v4-look-117",
+   "format": "v3",
+   "series": "v4",
+   "fam": "look",
+   "look": "fruit",
+   "pair": null,
+   "by": null,
+   "n": 174,
+   "kind": "v4",
+   "batch": "v4-2026-12-31",
+   "hook": "Nine fruit. One rule.",
+   "length_s": 9.8,
+   "cover_ms": 200,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@9f9fd82d771e88f63d3b18e3e3e7272079fabe6a/videos/2027-01/nomeku-v4-look-117.mp4",
+    "text": "Nine fruit. One rule.\n\nSame rules, zero guesses: fill the board with notes, then one sweep per fruit. Could you solve it without a single number? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@9f9fd82d771e88f63d3b18e3e3e7272079fabe6a/videos/2027-01/nomeku-v4-look-117.mp4",
+    "title": "Nine fruit. One rule.",
+    "text": "Same rules, zero guesses: fill the board with notes, then one sweep per fruit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
    "id": "v4-look-111",
    "slot": "2027-01-01T18:00:00-03:00",
    "video": "nomeku-v4-look-111",
@@ -709,6 +738,35 @@
     "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@4488789ed3ec8bf1d94a5ccbf2222ebe721a8dfa/videos/2027-01/nomeku-v4-look-111.mp4",
     "title": "Every number is a sea animal.",
     "text": "Same rules, zero guesses: fill the board with notes, then one sweep per sea animal. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-rain-118",
+   "slot": "2027-01-01T21:00:00-03:00",
+   "video": "nomeku-v4-rain-118",
+   "format": "v3",
+   "series": "v4",
+   "fam": "rain",
+   "look": null,
+   "pair": null,
+   "by": null,
+   "n": 290,
+   "kind": "v4",
+   "batch": "v4-2026-12-31",
+   "hook": "Every tile has one place.",
+   "length_s": 11.1,
+   "cover_ms": 900,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@9f9fd82d771e88f63d3b18e3e3e7272079fabe6a/videos/2027-01/nomeku-v4-rain-118.mp4",
+    "text": "Every tile has one place.\n\n81 tiles and only one way they fit. Every Nomeku sudoku has exactly one solution, so you never have to guess. Did you spot where the last tile goes? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #oddlysatisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@9f9fd82d771e88f63d3b18e3e3e7272079fabe6a/videos/2027-01/nomeku-v4-rain-118.mp4",
+    "title": "Every tile has one place.",
+    "text": "81 tiles and only one way they fit. Every Nomeku sudoku has exactly one solution, so you never have to guess. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
    }
   },
   {
