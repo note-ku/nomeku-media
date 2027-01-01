@@ -828,6 +828,35 @@
    }
   },
   {
+   "id": "v4-look-127",
+   "slot": "2027-01-02T12:30:00-03:00",
+   "video": "nomeku-v4-look-127",
+   "format": "v3",
+   "series": "v4",
+   "fam": "look",
+   "look": "asiaoce",
+   "pair": null,
+   "by": null,
+   "n": 210,
+   "kind": "v4",
+   "batch": "v4-2027-01-01",
+   "hook": "Learn nine flags before the end.",
+   "length_s": 9.2,
+   "cover_ms": 1700,
+   "offer": false,
+   "tiktok": {
+    "channel": "6b36bb49ff36e1dda2614662",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e6c7f79223b4065dc0e38446cbb987582815dc1a/videos/2027-01/nomeku-v4-look-127.mp4",
+    "text": "Learn nine flags before the end.\n\nSame rules, zero guesses: fill the board with notes, then one sweep per flag. Could you solve it without a single number? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e6c7f79223b4065dc0e38446cbb987582815dc1a/videos/2027-01/nomeku-v4-look-127.mp4",
+    "title": "Learn nine flags before the end.",
+    "text": "Same rules, zero guesses: fill the board with notes, then one sweep per flag. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
    "id": "v4-look-125",
    "slot": "2027-01-02T15:00:00-03:00",
    "video": "nomeku-v4-look-125",
@@ -854,6 +883,151 @@
     "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@bc0a32345aba29c04adfa522349f3a0fecbef032/videos/2027-01/nomeku-v4-look-125.mp4",
     "title": "Stay until the last flag.",
     "text": "Same rules, zero guesses: fill the board with notes, then one sweep per flag. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-nine-128",
+   "slot": "2027-01-02T18:00:00-03:00",
+   "video": "nomeku-v4-nine-128",
+   "format": "v3",
+   "series": "v4",
+   "fam": "nine",
+   "look": "ocean",
+   "pair": null,
+   "by": null,
+   "n": 302,
+   "kind": "v4",
+   "batch": "v4-2027-01-01",
+   "hook": "Don’t scroll until the last tile.",
+   "length_s": 9.3,
+   "cover_ms": 1700,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e6c7f79223b4065dc0e38446cbb987582815dc1a/videos/2027-01/nomeku-v4-nine-128.mp4",
+    "text": "Don’t scroll until the last tile.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e6c7f79223b4065dc0e38446cbb987582815dc1a/videos/2027-01/nomeku-v4-nine-128.mp4",
+    "title": "Don’t scroll until the last tile.",
+    "text": "Every cell already holds one note, so one finger confirms the whole board, digit by digit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-look-129",
+   "slot": "2027-01-02T21:00:00-03:00",
+   "video": "nomeku-v4-look-129",
+   "format": "v3",
+   "series": "v4",
+   "fam": "look",
+   "look": "america",
+   "pair": null,
+   "by": null,
+   "n": 334,
+   "kind": "v4",
+   "batch": "v4-2027-01-01",
+   "hook": "Don’t skip the last flag.",
+   "length_s": 9.4,
+   "cover_ms": 1700,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e6c7f79223b4065dc0e38446cbb987582815dc1a/videos/2027-01/nomeku-v4-look-129.mp4",
+    "text": "Don’t skip the last flag.\n\nSame rules, zero guesses: fill the board with notes, then one sweep per flag. Could you solve it without a single number? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@e6c7f79223b4065dc0e38446cbb987582815dc1a/videos/2027-01/nomeku-v4-look-129.mp4",
+    "title": "Don’t skip the last flag.",
+    "text": "Same rules, zero guesses: fill the board with notes, then one sweep per flag. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-nine-130",
+   "slot": "2027-01-03T10:00:00-03:00",
+   "video": "nomeku-v4-nine-130",
+   "format": "v3",
+   "series": "v4",
+   "fam": "nine",
+   "look": "gold",
+   "pair": null,
+   "by": null,
+   "n": 156,
+   "kind": "v4",
+   "batch": "v4-2027-01-01",
+   "hook": "Watch it go 1 to 9.",
+   "length_s": 9.1,
+   "cover_ms": 1700,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0e3ea755891aaadaba71fd9797306aa46e7201b8/videos/2027-01/nomeku-v4-nine-130.mp4",
+    "text": "Watch it go 1 to 9.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0e3ea755891aaadaba71fd9797306aa46e7201b8/videos/2027-01/nomeku-v4-nine-130.mp4",
+    "title": "Watch it go 1 to 9.",
+    "text": "Every cell already holds one note, so one finger confirms the whole board, digit by digit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-look-131",
+   "slot": "2027-01-03T12:30:00-03:00",
+   "video": "nomeku-v4-look-131",
+   "format": "v3",
+   "series": "v4",
+   "fam": "look",
+   "look": "africa",
+   "pair": null,
+   "by": null,
+   "n": 173,
+   "kind": "v4",
+   "batch": "v4-2027-01-01",
+   "hook": "Wait for the last flag.",
+   "length_s": 9.5,
+   "cover_ms": 1700,
+   "offer": false,
+   "tiktok": {
+    "channel": "6b36bb49ff36e1dda2614662",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0e3ea755891aaadaba71fd9797306aa46e7201b8/videos/2027-01/nomeku-v4-look-131.mp4",
+    "text": "Wait for the last flag.\n\nSame rules, zero guesses: fill the board with notes, then one sweep per flag. Could you solve it without a single number? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0e3ea755891aaadaba71fd9797306aa46e7201b8/videos/2027-01/nomeku-v4-look-131.mp4",
+    "title": "Wait for the last flag.",
+    "text": "Same rules, zero guesses: fill the board with notes, then one sweep per flag. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
+   }
+  },
+  {
+   "id": "v4-nine-132",
+   "slot": "2027-01-03T15:00:00-03:00",
+   "video": "nomeku-v4-nine-132",
+   "format": "v3",
+   "series": "v4",
+   "fam": "nine",
+   "look": "dark",
+   "pair": null,
+   "by": null,
+   "n": 32,
+   "kind": "v4",
+   "batch": "v4-2027-01-01",
+   "hook": "Follow every tile to the end.",
+   "length_s": 8.8,
+   "cover_ms": 1700,
+   "offer": false,
+   "instagram": {
+    "channel": "6afb8e16ece6dfde5fed03c2",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0e3ea755891aaadaba71fd9797306aa46e7201b8/videos/2027-01/nomeku-v4-nine-132.mp4",
+    "text": "Follow every tile to the end.\n\nEvery cell already holds one note, so one finger confirms the whole board, digit by digit. Did you make it to the end? 👇 Solved with the Nomeku Method. Play free at nomeku.com (link in bio). Coming soon to Google Play.\n\n#sudoku #puzzle #logicpuzzles #sudokulovers #satisfying"
+   },
+   "youtube_text": {
+    "channel": "6afb8eb5ece6dfde5fed1711",
+    "url": "https://cdn.jsdelivr.net/gh/note-ku/nomeku-media@0e3ea755891aaadaba71fd9797306aa46e7201b8/videos/2027-01/nomeku-v4-nine-132.mp4",
+    "title": "Follow every tile to the end.",
+    "text": "Every cell already holds one note, so one finger confirms the whole board, digit by digit. Solved with the Nomeku Method. Play free: nomeku.com/youtube Coming soon to Google Play. #sudoku #shorts"
    }
   }
  ],
